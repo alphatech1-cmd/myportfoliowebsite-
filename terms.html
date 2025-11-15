@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Terms of Use — Portfolio of a Front-End Developer" />
+  <title>Terms of Use — Emmanuel Orji</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --accent:#0ea5a4;
+      --container:1100px;
+      --radius:10px;
+      --max-width:900px;
+      --page-padding:24px;
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      background:linear-gradient(180deg,#fbfdff 0%, #ffffff 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+      font-size:16px;
+    }
+
+    .page {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:48px 16px;
+    }
+
+    .card{
+      width:100%;
+      max-width:var(--max-width);
+      background: #fff;
+      border-radius:var(--radius);
+      box-shadow: 0 8px 30px rgba(20,20,30,0.06);
+      padding:32px;
+      border:1px solid rgba(15,23,42,0.03);
+    }
+
+    header.card-header{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:8px;
+    }
+
+    .brand {
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .logo {
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),#0369a1);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:600;
+      font-size:18px;
+      box-shadow: 0 6px 18px rgba(14,165,164,0.12);
+    }
+
+    h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:-0.2px;
+    }
+
+    .last-updated{
+      color:var(--muted);
+      font-size:14px;
+      margin-top:6px;
+    }
+
+    hr.divider{
+      border:0;
+      height:1px;
+      background:linear-gradient(90deg,transparent,#eef2f7,transparent);
+      margin:20px 0 28px;
+    }
+
+    .terms h2{
+      margin-top:24px;
+      margin-bottom:8px;
+      font-size:18px;
+    }
+
+    .terms p{
+      margin:0 0 12px 0;
+      color:var(--text);
+    }
+
+    .muted {
+      color:var(--muted);
+    }
+
+    ul {
+      padding-left:18px;
+      margin:0 0 12px 0;
+    }
+
+    .callout {
+      border-left:4px solid var(--accent);
+      background: #f8fffe;
+      padding:12px 14px;
+      border-radius:6px;
+      margin:16px 0;
+      color:var(--text);
+    }
+
+    .small{
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:22px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .btn {
+      display:inline-block;
+      text-decoration:none;
+      padding:10px 14px;
+      border-radius:8px;
+      background:var(--accent);
+      color:white;
+      font-weight:600;
+      font-size:14px;
+      box-shadow: 0 6px 18px rgba(14,165,164,0.10);
+    }
+
+    /* Responsive */
+    @media (max-width:720px){
+      .card{
+        padding:20px;
+      }
+      .logo{ width:48px; height:48px; font-size:16px; border-radius:10px;}
+    }
+  </style>
+</head>
+<body>
+  <main class="page" role="main">
+    <article class="card" aria-labelledby="terms-title">
+      <header class="card-header">
+        <div class="brand" aria-hidden="true">
+          <div class="logo">YN</div>
+          <div>
+            <h1 id="terms-title">Terms of Use</h1>
+            <div class="last-updated">Last Updated: <strong id="lastUpdated">17-february 2024</strong></div>
+          </div>
+        </div>
+
+        <div class="small muted">Portfolio </div>
+      </header>
+
+      <hr class="divider" />
+
+      <section class="terms" aria-labelledby="overview-heading">
+        <h2 id="overview-heading">Welcome</h2>
+        <p>Welcome to my portfolio website. By accessing or using this website, you agree to the following terms and conditions. Please read them carefully before browsing or using any part of this site.</p>
+
+        <h2 id="purpose-heading">1. Purpose of This Website</h2>
+        <p>This website is designed to showcase my personal projects, technical skills, and professional experience as a Front-End Developer. All information and materials are provided solely for informational and promotional purposes.</p>
+
+        <h2 id="ip-heading">2. Intellectual Property</h2>
+        <p>All content on this website — including code samples, designs, images, logos, and written materials — are owned by me unless otherwise stated.</p>
+        <p>You may view, share, or reference my projects for learning or collaboration purposes, <strong>but you may not copy, reproduce, or distribute</strong> my work for commercial use without my written permission.</p>
+
+        <h2 id="links-heading">3. Project Demos and External Links</h2>
+        <p>Some sections may include links to live demos, GitHub repositories, or other external sites.</p>
+        <div class="callout">
+          <p class="small"><strong>Note:</strong> I am <em>not</em> responsible for the content, security, or availability of any third-party websites linked from this portfolio.</p>
+        </div>
+
+        <h2 id="accuracy-heading">4. Accuracy of Information</h2>
+        <p>While I strive to keep all information accurate and up to date, I make no guarantees about the completeness or reliability of any content. Visitors use this site and its information <em>at their own discretion and risk.</em></p>
+
+        <h2 id="contact-heading">5. Contact and Communication</h2>
+        <p>When you contact me through this website’s form or via email, your information is used solely for communication purposes. I do not share personal information with third parties unless legally required.</p>
+
+        <h2 id="liability-heading">6. Liability Disclaimer</h2>
+        <p>I am not liable for any damages, data loss, or technical issues that arise from using this website or any linked resources. All content is provided <em>“as is”</em> without any warranties.</p>
+
+        <h2 id="updates-heading">7. Updates to These Terms</h2>
+        <p>I reserve the right to update or modify these Terms of Use at any time. Any changes will be reflected with an updated “Last Updated” date on this page.</p>
+
+        <hr style="margin:20px 0;border:0;height:1px;background:#f1f5f9;" aria-hidden="true"/>
+
+        <p class="small">By continuing to use this website, you acknowledge that you have read, understood, and agreed to these Terms of Use.</p>
+
+        <footer>
+          <div class="small muted">If you have questions, please <a href="alphatechnology.hq@gmail.com">email me</a>.</div>
+          <a class="btn" href="resume.pdf" download>Download Resume</a>
+        </footer>
+      </section>
+    </article>
+  </main>
+
+  <script>
+  
+  </script>
+</body>
+</html>

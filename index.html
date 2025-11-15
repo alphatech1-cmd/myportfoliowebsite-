@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Personal portfolio of a Front-End Web Developer. Showcasing projects, skills, and contact information." />
+  <meta name="author" content="Your Name" />
+  <title>Emmanuel Orji — Front-End Developer</title>
+
+  <meta property="og:title" content="Emmanuel Orji — Front-End Developer" />
+  <meta property="og:description" content="Creative Front-End Developer specializing in performant, accessible, and pixel-perfect UI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body class="theme-dark">
+
+  <header class="nav-wrap" id="header" role="banner">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Home">
+        <span class="logo-mark" aria-hidden="true">EO</span>
+        <span class="logo-text">Emmanuel Orji</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#about" data-link>About</a></li>
+        <li><a href="#skills" data-link>Skills</a></li>
+        <li><a href="#projects" data-link>Projects</a></li>
+        <li><a href="#contact" data-link>Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a class="btn primary small" href="#contact">Hire Me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero-section full-bleed">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <p class="eyebrow">Hello — I'm</p>
+          <h1 class="hero-title">
+            Emmanuel Orji
+            <span class="hero-title-accent">Front-End Developer</span>
+          </h1>
+
+          <p class="hero-blurb">I design and build modern interfaces with performance, accessibility and delightful interactions in mind.</p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View my work</a>
+            <a class="btn ghost" href="#contact">Hire Me</a>
+          </div>
+
+          <ul class="quick-stats">
+            <li><strong>6+</strong> Projects</li>
+            <li><strong>4</strong> Years</li>
+            <li><strong>Remote</strong> Available</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="device-card" data-parallax>
+            <div class="card-glass"></div>
+            <div class="card-content">
+
+              <pre class="code-snippet" aria-hidden="true">
+<span class="t-key">&lt;header&gt;</span>
+  <span class="t-tag">&lt;nav&gt;</span> Build delightful UI
+<span class="t-key">&lt;/header&gt;</span>
+              </pre>
+            </div>
+            <div class="gradient-orb"></div>
+          </div>
+        </div>
+      </div>
+      <svg class="hero-divider" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,30 C360,100 1080,-40 1440,30 L1440,80 L0,80 Z" fill="currentColor" opacity="0.04"></path>
+      </svg>
+    </section>
+
+    <section id="about" class="section container" aria-labelledby="aboutTitle">
+      <div class="about-grid">
+        <div class="about-card animate-up">
+          <img src="potphoto1.jpg" alt="Profile photo" class="profile-photo" />
+          <div class="about-body">
+            <h2 id="aboutTitle">About Me</h2>
+            <p class="muted">I’m a front-end developer who builds beautiful and accessible user experiences. I focus on scalable CSS architectures, performant JavaScript, and pixel-perfect implementation from design.</p>
+
+            <div class="about-meta">
+              <div><strong>Location</strong><span>Rivers state, Nigeria</span></div>
+              <div><strong>Email</strong><span><a href="mailto:ojemmanuel97@gmail.com">ojemmanuel97@gmail.com</a>
+
+
+</a></span></div>
+              <div><strong>Availability</strong><span>Open for work</span></div>
+            </div>
+
+            <div class="about-actions">
+              <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+              <a class="btn ghost" href="#projects">See Projects</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-summary animate-up">
+          <h3>Tools & Workflow</h3>
+          <p class="muted">HTML, CSS (Grid/Flexbox), JavaScript (ES6+), React, TypeScript, accessibility, performance optimization, Git & collaborative workflows.</p>
+
+          <div class="tools">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>TypeScript</span><span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt" aria-labelledby="skillsTitle">
+      <div class="container">
+        <h2 id="skillsTitle" class="section-title animate-up">Skills</h2>
+        <p class="muted animate-up">Technical skills shown with progress and micro-animations.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card animate-up" data-skill-percent="95">
+            <div class="skill-header">
+              <h4>HTML</h4><span class="percent">95%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">Semantic markup and progressive enhancement.</p>
+          </div>
+
+          <div class="skill-card animate-up" data-skill-percent="92">
+            <div class="skill-header">
+              <h4>CSS</h4><span class="percent">92%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">Modern layout, animation, and architecture.</p>
+          </div>
+
+          <div class="skill-card animate-up" data-skill-percent="90">
+            <div class="skill-header">
+              <h4>JavaScript</h4><span class="percent">90%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">ES6+, async, and DOM performance.</p>
+          </div>
+
+          <div class="skill-card animate-up" data-skill-percent="88">
+            <div class="skill-header">
+              <h4>React</h4><span class="percent">79%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">Components, hooks, and state patterns.</p>
+          </div>
+
+          <div class="skill-card animate-up" data-skill-percent="80">
+            <div class="skill-header">
+              <h4>TypeScript</h4><span class="percent">65s%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">Gradual typing for reliability.</p>
+          </div>
+
+          <div class="skill-card animate-up" data-skill-percent="85">
+            <div class="skill-header">
+              <h4>Performance & SEO</h4><span class="percent">85%</span>
+            </div>
+            <div class="bar"><div class="bar-fill"></div></div>
+            <p class="muted small">Optimization, accessibility, and metrics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container" aria-labelledby="projectsTitle">
+      <h2 id="projectsTitle" class="section-title animate-up">Selected Projects</h2>
+      <p class="muted animate-up">Featured work — click to view live demos or source code.</p>
+
+      <div class="projects-grid">
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1523475496153-3d6cc3ab3e59?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" alt="Project 1">
+          </a>
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p class="muted small">Responsive marketing site with smooth animations.</p>
+            <div class="project-meta">
+              <span class="tech">HTML · CSS · JS</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=112233" alt="Project 2">
+          </a>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p class="muted small">Interactive React dashboard with accessible charts.</p>
+            <div class="project-meta">
+              <span class="tech">React · D3</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1532619041-177b6f6a3b71?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=778899" alt="Project 3">
+          </a>
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p class="muted small">SPA with code-splitting and fast load times.</p>
+            <div class="project-meta">
+              <span class="tech">Vite · React · TS</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=224466" alt="Project 4">
+          </a>
+          <div class="project-body">
+            <h3>Project Four</h3>
+            <p class="muted small">Design system and UI library built with accessibility in mind.</p>
+            <div class="project-meta">
+              <span class="tech">Storybook · React</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=445566" alt="Project 5">
+          </a>
+          <div class="project-body">
+            <h3>Project Five</h3>
+            <p class="muted small">Progressive web app with offline-first behaviors.</p>
+            <div class="project-meta">
+              <span class="tech">PWA · Service Worker</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt" tabindex="0">
+          <a class="media" href="#" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=667788" alt="Project 6">
+          </a>
+          <div class="project-body">
+            <h3>Project Six</h3>
+            <p class="muted small">Design-to-code example demonstrating pixel accuracy.</p>
+            <div class="project-meta">
+              <span class="tech">HTML · CSS · JS</span>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container" aria-labelledby="contactTitle">
+      <h2 id="contactTitle" class="section-title animate-up">Contact</h2>
+      <p class="muted animate-up">Let's collaborate — send a message and I will reply shortly.</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form animate-up" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required minlength="2" placeholder="Your full name" />
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            <span class="field-error" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Tell me about your project..."></textarea>
+            <span class="field-error" id="error-message" aria-live="polite"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-info animate-up">
+          <h3>Get in touch</h3>
+          <p class="muted">Prefer email? <a href="mailto:ojemmanuel97@gmail.com">ojemmanuel97@gmail.com</a></p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/orjitech" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+
+          <div class="contact-meta muted">
+            <p><strong>Availability:</strong> Weekdays</p>
+            <p><strong>Rate:</strong> Open to negotiation</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="muted">© <span id="year"></span> Emmanuel Orji. All rights reserved.</p>
+      </div>
+      <div class="footer-links muted">
+        <a href="#privacy">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+  <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="orjitech" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://ng.linkedin.com/in/orjitech?trk=profile-badge">Emmanuel Orji</a></div>
+              
+
+  <script src="script.js" defer></script>
+</body>
+</html>
